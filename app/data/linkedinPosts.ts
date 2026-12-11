@@ -111,7 +111,11 @@ const RAW_POSTS: Omit<LinkedInPost, "id">[] = [
   { urn: "urn:li:share:7440767811351875584", height: 605, category: "Global Connect" },
   { urn: "urn:li:share:7445859463049351168", height: 669, category: "Governance, Risk, Compliance" },
   { urn: "urn:li:share:7439895505876172800", height: 480, category: "Emotional Intelligence" },
+  { urn: "urn:li:share:7522342518198497280", height: 2011, category: "Global Connect" },
+  { urn: "urn:li:share:7520084114733998080", height: 1591, category: "Leadership" },
+  { urn: "urn:li:share:7517186662561636352", height: 1738, category: "AI & Digital" },
 ];
+
 
 /**
  * Generate unique IDs and sort posts by newest LinkedIn ID first.
