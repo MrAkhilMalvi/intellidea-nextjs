@@ -64,6 +64,77 @@ export const teamMembersData: Record<string, TeamMember> = {
       </>
     ),
   },
+
+//   "viresh-patel": {
+//   slug: "viresh-patel",
+//   name: "Viresh Patel",
+//   title: "Founder, MD & CEO",
+//   imageSrc: "/assets/viresh.png",
+//   imageAlt: "Viresh Patel",
+//   bio: (
+//     <>
+//       <p>
+//         <strong>Viresh Patel</strong> is a seasoned entrepreneur, business leader and <strong>strategic growth-preneur</strong> with nearly three decades of experience spanning Business Development, Corporate Strategy, Leadership, Technology, Financial Services and building collaborative business ecosystems.
+//       </p>
+
+//       <p>
+//         As the <strong>Founder, Managing Director & CEO of Intellidea</strong>, Viresh is driven by a distinctive philosophy: businesses do not grow through isolated services, individual interventions or disconnected capabilities. Sustainable growth happens when the right <strong>strategy, people, expertise, technology, capital, partnerships and market opportunities</strong> come together with a shared vision and focused execution.
+//       </p>
+
+//       <p>
+//         With a career spanning <strong>IT and IT-enabled Services, BFSI, IT Education, Online Assessments and US Healthcare</strong>, Viresh has built a reputation for navigating complex business challenges, driving strategic initiatives, developing institutional relationships and translating opportunities into tangible business outcomes. His experience includes partnering with large corporates, universities, PSUs, regulators and government bodies, with business exposure across <strong>India, the US, Europe and the Middle East</strong>.
+//       </p>
+
+//       <p>
+//         Prior to embarking on his entrepreneurial journey, Viresh served as <strong>Vice President at an NSE Group Company for over 14 years</strong>, where he held senior leadership responsibilities and contributed to strategic business initiatives, client relationships and organisational growth. Earlier in his career, he worked with <strong>NIIT Ltd., Infovision Software and ISMART Global</strong>. His professional achievements include the prestigious <strong>NIIT Chairman's Excellence Award</strong> and the <strong>NSEIT CEO Special Recognition Award</strong>, among other recognitions.
+//       </p>
+
+//       <p>
+//         At <strong>Intellidea</strong>, Viresh is building an integrated <strong>Business Solutions and Growth Ecosystem</strong> that brings together experienced CXOs, industry experts, technology partners, business specialists, investors and market-access networks. The objective is to help organisations access capabilities that may otherwise be fragmented or difficult to build independently.
+//       </p>
+
+//       <p>
+//         Through this collaborative approach, he works with startups, SMEs, family-owned businesses, established enterprises and international organisations across several strategic areas:
+//       </p>
+
+//       <p>
+//         <strong>Business Strategy & Growth:</strong> Identifying growth opportunities, business transformation, strategic planning and execution.
+//       </p>
+
+//       <p>
+//         <strong>Growth Office as a Service:</strong> Enabling businesses to access strategic leadership, experienced CXOs and functional expertise without necessarily building large in-house teams.
+//       </p>
+
+//       <p>
+//         <strong>Global Market Access:</strong> Facilitating India market entry, international business development, trade partnerships, distribution and cross-border opportunities.
+//       </p>
+
+//       <p>
+//         <strong>Capital & Business Enablement:</strong> Connecting businesses with relevant funding networks, strategic resources, partnerships and growth opportunities.
+//       </p>
+
+//       <p>
+//         <strong>Innovation & Ecosystem Development:</strong> Bringing together entrepreneurs, institutions, technology providers and industry experts to solve complex challenges collectively.
+//       </p>
+
+//       <p>
+//         Beyond business, Viresh believes in the power of <strong>collaboration, knowledge exchange and empowering the next generation</strong>. He serves as <strong>Co-Chair of the Youth Council, GOPIO International (Global Organisation of People of Indian Origin)</strong>, an organisation representing a global diaspora of over 35 million people of Indian origin living outside India. In this capacity, he is keen to encourage diaspora youth leadership, entrepreneurship, university partnerships and cross-border collaboration.
+//       </p>
+
+//       <p>
+//         An academic <strong>Gold Medalist in Software Engineering and Systems Management</strong>, Viresh holds a <strong>Postgraduate qualification in Marketing Management</strong> and has completed the <strong>Alternate Leadership Excellence Programme at IIM Calcutta</strong>.
+//       </p>
+
+//       <p>
+//         A firm believer in the philosophy of <strong><em>"Insight to Innovate for Impact"</em></strong>, Viresh combines corporate leadership experience with entrepreneurial agility, relationship capital and an ecosystem-driven mindset. His strength lies in connecting the dots between <strong>people, businesses, capabilities, resources and markets</strong> to create opportunities that deliver measurable outcomes.
+//       </p>
+
+//       <p>
+//         <strong>His larger vision is to build bridges across businesses, industries and geographies – transforming individual capabilities into collective strength and collective opportunities into sustainable growth and lasting impact.</strong>
+//       </p>
+//     </>
+//   ),
+// },
   "jyoti-patel": {
     slug: "jyoti-patel",
     name: "Jyoti Patel",
@@ -599,28 +670,38 @@ export const teamMembersData: Record<string, TeamMember> = {
       </>
     ),
   },
-  "shekhar-mishal-c-suvarna": {
-    slug: "mishal-c-suvarna",
-    name: "Mishal C Suvarna",
-    title: "IT Business Leader",
-    imageSrc: "/assets/Mishal_C_Suvarna.png",
-    imageAlt: "Mishal C Suvarna",
-    bio: (
-      <>
-        <p>
-          Mishal C. Suvarna is a seasoned technology leader with over 20 years of experience in driving Enterprise Technology Strategy, Digital Transformation and Business enablement across geographies and industries, including BFSI, Manufacturing, Pharma, BPO and Retail.
-        </p>
-        <p>
-          Her expertise spans <strong>HR operations, talent management, employee relations, stakeholder engagement, policy development, 
-          and organisational culture building</strong>. Amee excels at aligning people strategies with business objectives, ensuring seamless execution and measurable outcomes.
-        </p>
-        <p>
-          Known for her empathetic leadership and structured problem-solving approach, she plays a pivotal role in strengthening HR systems, 
-          supporting employee success, and enabling organisations to build empowered, performance-driven teams.
-        </p>
-      </>
-    ),
-  },
+
+"mishal-c-suvarna": {
+  slug: "mishal-c-suvarna",
+  name: "Mishal C. Suvarna",
+  title: "IT Business Leader",
+  imageSrc: "/assets/Mishal_C_Suvarna.png",
+  imageAlt: "Mishal C. Suvarna",
+  bio: (
+    <>
+      <p>
+        <strong>Mishal C. Suvarna</strong> is a seasoned technology leader with over 20 years of experience in driving Enterprise Technology Strategy, Digital Transformation, and Business Enablement across diverse geographies and industries, including BFSI, Manufacturing, Pharma, BPO, and Retail. He brings a proven track record of aligning technology initiatives with business objectives to deliver sustainable growth, operational excellence, and measurable business outcomes.
+      </p>
+
+      <p>
+        His professional expertise spans <strong>Technology Leadership, IT Operations, Enterprise Architecture, Software Development, Programme Management, and Strategic Consulting</strong>. Combining strong business acumen with deep technical expertise and execution capabilities, he helps organisations transform complex business challenges into scalable, practical, and technology-driven solutions.
+      </p>
+
+      <p>
+        He brings extensive expertise in <strong>AI-driven Automation, Robotic Process Automation (RPA), Cloud Technologies, Digital Platforms, Data & Analytics, Enterprise Architecture, Cybersecurity, and IT Governance</strong>. His strategic approach focuses on leveraging emerging technologies to enhance operational efficiency, optimise technology investments, strengthen enterprise capabilities, and accelerate digital transformation.
+      </p>
+
+      <p>
+        Throughout his career, Mishal has successfully led large-scale enterprise transformation initiatives, managed technology teams of <strong>100+ professionals</strong>, overseen IT environments spanning <strong>2,000+ locations</strong>, and delivered significant cost optimisation and automation initiatives generating savings of <strong>INR 40M+</strong>.
+      </p>
+
+      <p>
+        At <strong>Intellidea</strong>, his focus is on empowering businesses of all sizes to harness technology as a strategic growth enabler. He drives initiatives across <strong>Technology Innovation, Intelligent Automation, IT Infrastructure and Technology Optimisation, and Business-Focused Digital Transformation</strong>, helping organisations build efficient, resilient, scalable, and future-ready technology ecosystems.
+      </p>
+    </>
+  ),
+},
+
   "raajesh-chalke": {
     slug: "raajesh-chalke",
     name: "Raajesh Chalke",
