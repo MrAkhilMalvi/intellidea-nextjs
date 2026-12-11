@@ -42,36 +42,38 @@ export const teamMembersData: Record<string, TeamMember> = {
     ),
   },
  
+
 "viresh-patel": {
   slug: "viresh-patel",
   name: "Viresh Patel",
   title: "Founder, MD & CEO",
-  imageSrc: "/assets/viresh.png",
+  imageSrc: "/assets/vireshsir.jpeg",
   imageAlt: "Viresh Patel",
   bio: (
     <>
       <p>
-        <strong>Viresh Patel</strong> is a seasoned entrepreneur, business leader and strategic growth-preneur with <strong>nearly three decades of experience</strong> across IT & IT-enabled services, BFSI, IT Education, Online Assessments and US Healthcare. He brings extensive expertise in <strong>corporate strategy, business development, market expansion and strategic partnerships</strong>, with business exposure across India, the US, Europe and the Middle East.
+        <strong>Viresh Patel</strong> is a seasoned entrepreneur, business leader and strategic growth-preneur with <strong>nearly three decades of experience</strong> spanning market development, corporate strategy, leadership, technology, financial services and collaborative business ecosystems. His expertise spans IT & IT-enabled services, BFSI, IT Education, Online Assessments and US Healthcare, with business exposure across <strong>India, the US, Europe and the Middle East</strong>.
       </p>
 
       <p>
-        As the <strong>Founder, MD & CEO of Intellidea</strong>, Viresh is building an integrated business solutions and growth ecosystem that connects businesses with the right <strong>people, expertise, technology, capital, strategic partners and market opportunities</strong>. Driven by a collaborative growth philosophy, he focuses on transforming ideas into actionable strategies, unlocking business potential and creating <strong>sustainable, measurable business outcomes</strong>.
+        As the <strong>Founder, MD & CEO of Intellidea</strong>, Viresh is building an integrated business solutions and growth ecosystem that connects businesses with the right <strong>strategy, people, expertise, technology, capital, partnerships and market opportunities</strong>. Driven by the belief that sustainable growth comes through collaboration and focused execution, he brings together experienced CXOs, industry experts, technology partners, business specialists, investors and market-access networks to transform ideas into actionable strategies and <strong>measurable business outcomes</strong>.
       </p>
 
       <p>
-        Beyond entrepreneurship, Viresh serves as <strong>Co-Chair of the Youth Council, GOPIO International (Global Organisation of People of Indian Origin)</strong>, supporting global diaspora youth leadership, entrepreneurship, university partnerships and cross-border collaboration. He is passionate about connecting business communities, fostering knowledge exchange and <strong>empowering the next generation of leaders</strong>.
+        Beyond business, Viresh serves as <strong>Co-Chair of the Youth Council, GOPIO International (Global Organisation of People of Indian Origin)</strong>, an organisation representing a global diaspora of over <strong>35 million people of Indian origin</strong> living outside India. He is passionate about encouraging diaspora youth leadership, entrepreneurship, university partnerships and cross-border collaboration while fostering <strong>knowledge exchange and empowering the next generation of leaders</strong>.
       </p>
 
       <p>
-        Prior to his entrepreneurial journey, Viresh served as <strong>Vice President at an NSE Group Company for over 14 years</strong>, contributing to strategic business initiatives, institutional relationships and organisational growth. Earlier, he worked with <strong>NIIT Ltd., Infovision Software and ISMART Global</strong>, partnering with leading enterprises, universities, PSUs, regulators and government organisations. His professional achievements include the prestigious <strong>NIIT Chairman's Excellence Award</strong> and <strong>NSEIT CEO Special Recognition Award</strong>.
+        Prior to his entrepreneurial journey, Viresh served as <strong>Vice President at an NSE Group Company for over 14 years</strong>, where he held senior leadership responsibilities and contributed to strategic business initiatives, client relationships and organisational growth. Earlier, he worked with <strong>NIIT Ltd., Infovision Software and ISMART Global</strong>. Throughout his career, he has partnered with large enterprises, PSUs, regulators, academia and government bodies, navigating complex business challenges and translating opportunities into tangible outcomes. His professional achievements include the prestigious <strong>NIIT Chairman's Excellence Award</strong> and <strong>NSEIT CEO Special Recognition Award</strong>, among other recognitions.
       </p>
 
       <p>
-        A <strong>Gold Medalist in Software Engineering and Systems Management</strong>, Viresh holds a Postgraduate qualification in Marketing Management and has completed the <strong>Alternate Leadership Excellence Programme at IIM Calcutta</strong>. His larger vision is to connect <strong>businesses, capabilities, capital and markets</strong>, transforming individual strengths into collective opportunities and building collaborative ecosystems that drive <strong>sustainable growth and lasting impact</strong>.
+        A <strong>Gold Medalist in Software Engineering and Systems Management</strong>, Viresh holds a Postgraduate qualification in Marketing Management and has completed the <strong>Alternate Leadership Excellence Programme at IIM Calcutta</strong>. His strength lies in connecting people, businesses, capabilities, resources and markets to create opportunities that deliver measurable outcomes. His larger vision is to <strong>build bridges across businesses, industries and geographies</strong>, transforming individual capabilities into collective strength and collaborative opportunities into <strong>sustainable growth and lasting impact</strong>.
       </p>
     </>
   ),
 },
+
 
 
 //   "viresh-patel": {
