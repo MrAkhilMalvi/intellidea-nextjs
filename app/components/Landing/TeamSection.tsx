@@ -2,8 +2,9 @@ import React from "react";
 
 const teamData = [
   { img: "./assets/Richard.png", name: "Richard George", title: "Creative Head", desc: "A seasoned visionary with an illustrious career spanning over 30 years, Richard brings unparalleled expertise in creative...", link: "/team/richard-george" },
-  { img: "./assets/SA ID.png", name: "Shekhar Agarwal", title: "Compliance & Statutory Auditor", desc: "Shekhar Agarwal is a distinguished Fellow Member of the ICAI...", link: "/team/shekhar-agarwal" },
+   { img: "./assets/Mishal_C_Suvarna.png", name: "Mishal C Suvarna", title: "IT Business Leader", desc: "Mishal C. Suvarna is a seasoned technology leader with over 20 years of experience in driving Enterprise Technology Strategy...", link: "/team/mishal-c-suvarna" },
   { img: "./assets/Amee.png", name: "Amee Sedani", title: "HR Business Lead", desc: "Dedicated and passionate professional with nearly a decade of rich experience in the dynamic field of Human Resources...", link: "/team/amee-sedani" },
+  { img: "./assets/SA ID.png", name: "Shekhar Agarwal", title: "Compliance & Statutory Auditor", desc: "Shekhar Agarwal is a distinguished Fellow Member of the ICAI...", link: "/team/shekhar-agarwal" },
 ];
 
 export const TeamSection: React.FC = () => (
@@ -12,7 +13,7 @@ export const TeamSection: React.FC = () => (
       <h2 className="font-display font-bold text-[#2C466D] text-[28px] md:text-[32px] lg:text-[42px] mb-12 lg:mb-16 text-center">
         Our Team
       </h2>
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      <div className="grid grid-cols-1 md:grid-cols-4 gap-8 max-w-8xl mx-auto">
         {teamData.map((member, idx) => (
           <div key={idx} className="bg-white rounded-xl overflow-hidden shadow-lg border border-gray-100 hover:-translate-y-2 transition-transform duration-300 flex flex-col group">
             <div className="w-full h-auto md:h-80 lg:h-105 overflow-hidden">

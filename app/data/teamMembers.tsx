@@ -599,6 +599,28 @@ export const teamMembersData: Record<string, TeamMember> = {
       </>
     ),
   },
+  "shekhar-mishal-c-suvarna": {
+    slug: "mishal-c-suvarna",
+    name: "Mishal C Suvarna",
+    title: "IT Business Leader",
+    imageSrc: "/assets/Mishal_C_Suvarna.png",
+    imageAlt: "Mishal C Suvarna",
+    bio: (
+      <>
+        <p>
+          Mishal C. Suvarna is a seasoned technology leader with over 20 years of experience in driving Enterprise Technology Strategy, Digital Transformation and Business enablement across geographies and industries, including BFSI, Manufacturing, Pharma, BPO and Retail.
+        </p>
+        <p>
+          Her expertise spans <strong>HR operations, talent management, employee relations, stakeholder engagement, policy development, 
+          and organisational culture building</strong>. Amee excels at aligning people strategies with business objectives, ensuring seamless execution and measurable outcomes.
+        </p>
+        <p>
+          Known for her empathetic leadership and structured problem-solving approach, she plays a pivotal role in strengthening HR systems, 
+          supporting employee success, and enabling organisations to build empowered, performance-driven teams.
+        </p>
+      </>
+    ),
+  },
   "raajesh-chalke": {
     slug: "raajesh-chalke",
     name: "Raajesh Chalke",
